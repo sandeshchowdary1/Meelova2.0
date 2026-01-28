@@ -1,0 +1,150 @@
+.lp-navbar-nav {
+  background: #fff;
+  padding: 8px 32px;
+  font-family: Arial, sans-serif;
+  border-bottom: 1px solid #f2f2f2; 
+  position: relative; /* Add position relative to be the anchor for the absolute menu */
+}
+.lp-navbar-div-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.lp-navbar-div-logo {
+  display: flex;
+  align-items: center;
+}
+
+.lp-navbar-img-logo {
+  height: 40px;
+  margin-right: 10px;
+}
+
+.lp-navbar-span-logo-text {
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: #54332a;
+  
+}
+.lp-navbar-a-logo-link {
+    display: flex;        
+  align-items: center;
+  text-decoration: none;
+}
+.lp-navbar-div-actions {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+
+.lp-navbar-a-list-service {
+  border: 2px solid #54332a;
+  border-radius: 12px;
+  padding: 9px 28px;
+  color: #54332a;
+  background: #fff;
+  font-size: 1rem;
+  text-decoration: none;
+  transition: background 0.2s, color 0.2s;
+}
+.lp-navbar-a-list-service:hover {
+  background: #f7e7c1;
+  color: #a65c00;
+}
+
+.lp-navbar-a-login-register {
+  background: #ff7f3f;
+  color: #fff;
+  border-radius: 12px;
+  padding: 9px 28px;
+  font-size: 1rem;
+  text-decoration: none;
+  border: 2px solid #ff7f3f;
+  font-weight: 500;
+  margin-left: 10px;
+  transition: background 0.2s, color 0.2s;
+}
+.lp-navbar-a-login-register:hover {
+  color: #54332a;
+}
+
+.lp-navbar-a-language-support {
+  color: #54332a;
+  font-size: 2rem;
+  margin-left: 10px;
+  text-decoration: none;
+  vertical-align: middle;
+}
+
+/* --- Mobile Responsive Styles --- */
+
+.lp-navbar-div-hamburger {
+  display: none;
+  font-size: 1.8rem;
+  color: #54332a;
+  cursor: pointer;
+}
+.lp-navbar-languagetraslater-icon{
+    height: 40px;
+    width: 45px;
+}
+
+@media (max-width: 768px) {
+  /* Show the hamburger icon */
+  .lp-navbar-div-hamburger {
+    display: block;
+    z-index: 101; /* Ensure it's above the menu */
+  }
+
+  /* Hide the desktop links */
+  .lp-navbar-div-actions {
+    display: none; /* Hide by default */
+    
+    /* Style as a dropdown menu */
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    
+    position: absolute;
+    top: 60px; /* Position below navbar (padding + border height) */
+    left: 0;
+    width: 100%;
+    
+    background: #fff;
+    padding: 30px 0;
+    box-shadow: 0 5px 10px rgba(0, 0, 0, 0.05);
+    z-index: 100;
+  }
+
+  /* This class is toggled by React to show the menu */
+  .lp-navbar-div-actions.active {
+    display: flex;
+  }
+  
+  /* Make buttons wider for easier tapping */
+  .lp-navbar-a-list-service,
+  .lp-navbar-a-login-register {
+    width: 50%;
+    text-align: center;
+    margin-left: 0;
+    padding: 12px 24px;
+    font-size: 1.1rem;
+  }
+  
+  /* Adjust language icon margins */
+  .lp-navbar-a-language-support {
+    margin-left: 0;
+    font-size: 1.8rem;
+  }
+
+  /* Original styles for logo sizing */
+  .lp-navbar-img-logo {
+    height: 36px;
+  }
+  .lp-navbar-span-logo-text {
+    font-size: 1.5rem;
+  }
+}

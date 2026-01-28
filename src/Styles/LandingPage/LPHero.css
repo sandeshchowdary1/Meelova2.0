@@ -1,0 +1,344 @@
+/* --- Main Hero Section --- */
+.lp-hero-section {
+  position: relative;
+  height: 80vh; /* Viewport height */
+  min-height: 500px;
+  width: 100%;
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  color: #fff;
+  padding: 1rem;
+  box-sizing: border-box;
+  margin-bottom: 2rem;
+}
+.lp-hero-search-link {
+  text-decoration: none;
+  color: inherit;
+}
+/* Dark overlay for better text contrast */
+.lp-hero-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgba(0, 0, 0, 0.45);
+  z-index: 1;
+}
+
+/* Content wrapper */
+.lp-hero-content {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.5rem;
+  max-width: 1200px;
+  width: 100%;
+}
+
+.lp-hero-title {
+  font-size: 3rem;
+  font-weight: 700;
+  color: #ff7f41; /* Brand orange */
+  margin: 0;
+  text-shadow: 1px 1px 4px rgba(0,0,0,0.3);
+}
+
+.lp-hero-tagline {
+  font-size: 2rem;
+  font-weight: 400;
+  color: #fff;
+  margin: -1rem 0 0 0; /* Pulls it closer to the title */
+  text-shadow: 1px 1px 3px rgba(0,0,0,0.3);
+}
+
+/* --- NEW: Search Container Wrapper --- */
+.lp-hero-search-container {
+  display: flex;
+  align-items: center; /* Vertically center bar and button */
+  margin: 0rem auto 0 auto; /* Top margin only */
+  /* width: 100%; */
+  max-width: 900px; /* Adjust max-width as needed */
+  padding: 0 1rem; /* Padding for smaller desktop screens */
+  box-sizing: border-box;
+}
+
+/* --- Search Bar (UPDATED) --- */
+.lp-hero-searchbar {
+  /* margin-top: 2rem; */ /* REMOVED - Moved to container */
+  background: #fff;
+  border-radius: 50px 50px; /* Rounded left corners */
+  padding: 0.5rem; /* Adjusted padding */
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.15);
+  color: #333;
+  flex: 1; /* Make bar take up available space */
+}
+
+.lp-hero-search-input {
+  position: relative; /* Anchor for the dropdown */
+  display: flex;
+  align-items: center;
+  /* Vertical dividers */
+  border-right: 1px solid #eaeaea;
+}
+
+/* Remove divider from last input */
+.lp-hero-search-input:last-of-type {
+  border-right: none;
+}
+
+/* --- Location Input Styles --- */
+.lp-hero-location-input {
+  padding: 0.5rem 0.5rem 0.5rem 1.5rem; /* Space for icon */
+  gap: 0.6rem;
+  cursor: pointer;
+  /* flex: 1; Allow it to take up space */
+  width: 150px; /* Fixed width for location input */
+}
+
+.lp-hero-location-textfield {
+  border: none;
+  outline: none;
+  background: none;
+  font-family: inherit;
+  font-size: 1rem;
+  color: #444;
+  width: 100%; /* Fill available space */
+}
+.lp-hero-location-textfield::placeholder {
+  color: #777;
+}
+
+/* --- UPDATED Button padding --- */
+.lp-hero-search-btn {
+  background: none;
+  border: none;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  font-size: 1rem;
+  font-family: inherit;
+  color: #444;
+  padding: 0.75rem 1.5rem; /* Adjusted padding to match bar height */
+  white-space: nowrap; /* Prevent text wrapping */
+}
+
+.lp-hero-icon {
+  font-size: 1.3rem;
+  color: #ff7f41; /* Brand color for icons */
+}
+
+.lp-hero-search-btn:hover {
+  color: #000;
+}
+
+/* --- Main Search Button (UPDATED) --- */
+.lp-hero-search-submit {
+  background: #ff7f41;
+  color: #fff;
+  border: none;
+  border-radius: 50px 50px ; /* Rounded right corners */
+  margin-left: 5px;
+  /* --- UPDATED PADDING to match bar height --- */
+  /* (bar pad 0.5rem) + (btn pad 0.75rem) = 1.25rem vertical padding */
+  padding: 1.29rem 2.5rem;
+  
+  font-size: 1rem; /* Match other font */
+  font-weight: 600;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+  /* margin-top: 1.5rem; */ /* REMOVED */
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+.lp-hero-search-submit:hover {
+  background: #e66a2f; /* Darker orange */
+  transform: scale(1.02);
+}
+
+/* --- Dropdowns (Unchanged) --- */
+.lp-hero-dropdown {
+  position: absolute;
+  top: 140%; /* Position below the input */
+  left: 0;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
+  padding: 1rem;
+  z-index: 10;
+  min-width: 260px;
+  text-align: left;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  
+  /* Fade-in Animation */
+  opacity: 0;
+  transform: translateY(-10px);
+  animation: lp-hero-fadeIn 0.25s ease-out forwards;
+}
+
+@keyframes lp-hero-fadeIn {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.lp-hero-dropdown-item {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.75rem 1rem;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+  color: #333;
+  text-decoration: none;
+  background: none;
+  border: none;
+  width: 100%;
+  font-size: 0.95rem;
+  font-family: inherit;
+}
+
+.lp-hero-dropdown-item:hover {
+  background-color: #f6f6f6;
+}
+
+/* Date & Time Dropdown (Unchanged) */
+.lp-hero-dropdown-title {
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: #777;
+  margin: 0 0 0.5rem 0.25rem;
+  text-transform: uppercase;
+}
+
+.lp-hero-date-input {
+  width: 100%;
+  padding: 0.6rem;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  box-sizing: border-box;
+}
+
+.lp-hero-time-inputs {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+}
+.lp-hero-time-inputs label {
+  display: flex;
+  flex-direction: column;
+  font-size: 0.9rem;
+  gap: 0.3rem;
+  color: #555;
+  width: 100%;
+}
+.lp-hero-time-inputs input {
+   padding: 0.6rem;
+   border: 1px solid #ccc;
+   border-radius: 6px;
+   width: 100%;
+   box-sizing: border-box;
+}
+
+/* --- Mobile Responsive (UPDATED) --- */
+@media (max-width: 900px) {
+  .lp-hero-section {
+    height: auto;
+    min-height: 90vh;
+    padding: 3rem 1rem;
+  }
+  
+  .lp-hero-title {
+    font-size: 3rem;
+  }
+  .lp-hero-tagline {
+    font-size: 1.2rem;
+    width: 90%;
+  }
+
+  /* UPDATED: Search container on mobile */
+  .lp-hero-search-container {
+    flex-direction: column; /* Stack bar and button */
+    gap: 1rem; /* Space between bar and button */
+    padding: 0 1rem;
+    width: 90%;
+    max-width: 450px;
+  }
+
+  /* UPDATED: Search bar on mobile */
+  .lp-hero-searchbar {
+    flex-direction: column;
+    width: 100%;
+    border-radius: 20px; /* Full radius on mobile */
+    padding: 1rem;
+    gap: 0.75rem;
+  }
+
+  .lp-hero-search-input {
+    width: 100%;
+    border-right: none;
+    border-bottom: 1px solid #eaeaea; /* Stacked dividers */
+    padding-right: 0;
+    padding-bottom: 0.75rem;
+  }
+  
+  .lp-hero-search-input:last-of-type {
+     border-bottom: none;
+     padding-bottom: 0;
+  }
+  
+  /* Location input on mobile */
+  .lp-hero-location-input {
+    padding: 0.5rem 0.75rem;
+    gap: 0.6rem;
+    padding-bottom: 0.75rem; /* Match other inputs */
+  }
+  .lp-hero-location-textfield {
+    padding: 0.1rem;
+  }
+
+  .lp-hero-search-btn {
+    width: 100%;
+    justify-content: flex-start;
+    padding: 0.5rem 0.75rem; /* Revert mobile padding */
+  }
+  
+  /* UPDATED: Search button on mobile */
+  .lp-hero-search-submit {
+    width: 100%;
+    justify-content: center;
+    margin-top: 0; /* No margin-top needed */
+    border-radius: 50px; /* Full radius on mobile */
+    padding: 0.9rem 2.5rem; /* Revert mobile padding */
+  }
+  
+  .lp-hero-dropdown {
+    width: 100%;
+    top: 110%;
+    left: 0;
+    right: 0;
+    min-width: 0;
+  }
+  
+  .lp-hero-time-inputs {
+    flex-direction: column;
+    gap: 0.75rem;
+  }
+}

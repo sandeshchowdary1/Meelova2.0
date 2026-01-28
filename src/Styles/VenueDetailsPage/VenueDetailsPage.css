@@ -1,0 +1,458 @@
+/* --- General layout --- */
+.vd-root {
+  font-family: "Poppins", sans-serif;
+  color: #222;
+  background-color: #fafafa;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+}
+.lp-hero-search-link {
+  text-decoration: none;
+}
+/* --- Banner --- */
+.vd-banner {
+  position: relative;
+  width: 100%;
+  height: 380px;
+  overflow: hidden;
+}
+
+.vd-banner-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: brightness(90%);
+}
+
+.vd-view-photos {
+  position: absolute;
+  bottom: 20px;
+  right: 25px;
+  background: rgba(0, 0, 0, 0.65);
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  font-size: 15px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+.vd-view-photos:hover {
+  background: rgba(0, 0, 0, 0.85);
+}
+
+/* --- Main layout --- */
+.vd-main {
+  display: flex;
+  gap: 30px;
+  max-width: 1250px;
+  width: 100%;
+  padding: 30px 20px;
+  align-items: flex-start;
+}
+
+.vd-left {
+  flex: 1.7;
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+  min-width: 0; /* Prevents flex overflow */
+}
+
+/* --- Right side layout (Normal scroll) --- */
+.vd-right {
+  flex: 0.9;
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  /* Add sticky behavior if you want the whole column to stick */
+  /*
+  position: sticky;
+  top: 20px;
+  */
+}
+
+.vd-right-inner {
+  position: static; /* This ensures normal scrolling */
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.contact-card {
+  position: relative;
+  z-index: 1;
+}
+
+.below-contact-buttons {
+  display: flex;
+  gap: 10px;
+  margin-top: 15px; /* Spacing from contact card */
+  position: relative;
+  z-index: 0;
+}
+
+/* --- Card base --- */
+.card {
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  padding: 25px;
+  transition: box-shadow 0.3s ease;
+}
+.card:hover {
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.12);
+}
+
+.card-title {
+  font-size: 20px;
+  font-weight: 600;
+  margin-bottom: 14px;
+}
+
+/* --- Title section --- */
+.vd-title-card .vd-title {
+  font-size: 26px;
+  font-weight: 700;
+  color: #333;
+}
+
+.vd-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 10px 0;
+}
+
+.tag {
+  padding: 5px 12px;
+  border-radius: 20px;
+  font-size: 13px;
+  color: #fff;
+}
+.tag-blue { background: #007bff; }
+.tag-green { background: #28a745; }
+.tag-purple { background: #6f42c1; }
+
+.vd-meta {
+  margin-top: 5px;
+}
+.meta-line {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #555;
+  margin-bottom: 5px;
+  flex-wrap: wrap;
+}
+
+.meta-icon { color: #444; }
+.rating-line { margin-top: 4px; }
+.stars svg { color: #ffb703; }
+.rating-number { margin-left: 4px; font-weight: bold; }
+
+.dot {
+  width: 4px;
+  height: 4px;
+  background: #aaa;
+  border-radius: 50%;
+  display: inline-block;
+  margin: 0 6px;
+}
+
+.vd-description {
+  margin-top: 10px;
+  line-height: 1.6;
+  color: #555;
+}
+
+/* --- Info & Prices --- */
+.info-grid {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.info-left {
+  flex: 1;
+  min-width: 200px;
+}
+
+.info-right {
+  flex: 1;
+  min-width: 200px;
+}
+
+.info-row {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 8px;
+}
+
+.info-label {
+  font-weight: 600;
+  color: #444;
+}
+
+.price-card {
+  background: #f8f9fa;
+  border-radius: 10px;
+  padding: 15px;
+  margin-bottom: 10px;
+  text-align: center;
+}
+.price-title { font-weight: 600; }
+.price-value { font-size: 20px; font-weight: 700; color: #28a745; }
+.price-value.blue { color: #007bff; }
+.price-sub { font-size: 13px; color: #777; }
+.price-note { font-size: 13px; margin-top: 8px; }
+
+/* --- Facilities & Amenities --- */
+.amenities-grid {
+  display: grid;
+  /* This is already responsive! It will auto-fit columns */
+  grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
+  gap: 15px;
+}
+
+.amenity-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  border: 1px solid #e0e0e0;
+  border-radius: 10px;
+  padding: 10px 12px;
+  background: #fefefe;
+  font-size: 14px;
+  transition: background 0.3s, box-shadow 0.3s;
+}
+.amenity-item:hover {
+  background: #f3f9ff;
+  box-shadow: 0 1px 5px rgba(0, 0, 0, 0.08);
+}
+.amenity-icon { color: #007bff; font-size: 18px; }
+.subhead { margin-top: 18px; font-weight: 600; color: #333; }
+
+/* --- Additional Services --- */
+.services-row {
+  display: flex;
+  gap: 15px;
+  flex-wrap: wrap; /* This makes it responsive */
+}
+
+.service-card {
+  flex: 1;
+  min-width: 200px; /* Ensures they don't get too small before wrapping */
+  border: 1px solid #e0e0e0;
+  border-radius: 12px;
+  background: #fdfdfd;
+  text-align: left;
+  padding: 15px;
+  transition: all 0.3s;
+  cursor: pointer;
+}
+.service-card:hover {
+  background: #eaf4ff;
+  border-color: #007bff;
+}
+.service-title { font-weight: 600; color: #333; }
+.service-desc { font-size: 13px; margin-top: 4px; }
+.service-price { font-size: 14px; font-weight: 500; color: #007bff; margin-top: 6px; }
+
+/* --- Rules & Regulations --- */
+.rules-list { list-style: none; padding-left: 0; margin-bottom: 10px; }
+.rules-list li {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 6px;
+  font-size: 14px;
+}
+.rule-ok { color: #28a745; }
+.rule-icon { color: #007bff; }
+.rule-no { color: #dc3545; }
+
+/* --- Reviews & Ratings --- */
+.rating-summary {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  margin-bottom: 18px;
+  flex-wrap: wrap; /* This makes it responsive */
+}
+.big-rating { font-size: 48px; font-weight: 700; color: #007bff; }
+.rating-stars svg { color: #ffc107; }
+.rating-bars { flex: 1; min-width: 260px; }
+.rating-bar-row { display: flex; align-items: center; gap: 8px; margin-bottom: 5px; }
+.bar-left { width: 50px; font-size: 13px; color: #333; }
+.bar-track { flex: 1; height: 6px; background: #eee; border-radius: 3px; overflow: hidden; }
+.bar-fill { background: #007bff; height: 100%; border-radius: 3px; }
+.bar-count { width: 25px; text-align: right; font-size: 13px; }
+
+.review-item { display: flex; gap: 12px; margin-top: 15px; padding-top: 10px; border-top: 1px solid #eee; }
+.review-avatar { width: 50px; height: 50px; border-radius: 50%; object-fit: cover; }
+.review-body { flex: 1; }
+.review-head { font-size: 15px; font-weight: 600; }
+.review-text { font-size: 14px; margin-top: 4px; color: #444; }
+
+.write-review {
+  background: #007bff;
+  color: white;
+  padding: 8px 18px;
+  border: none;
+  border-radius: 8px;
+  font-weight: 500;
+  margin-bottom: 10px;
+  cursor: pointer;
+}
+.write-review:hover { background: #0056b3; }
+
+/* --- Booking + Contact cards --- */
+.booking-card .label { font-size: 13px; font-weight: 600; margin-top: 10px; color: #333; }
+.booking-card .input,
+.booking-card select {
+  width: 100%;
+  padding: 8px;
+  margin-top: 6px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+}
+.booking-card .btn { margin-top: 10px; }
+.booking-price { text-align: center; margin-bottom: 15px; }
+.booking-price .amount { font-size: 26px; font-weight: 700; color: #28a745; }
+.booking-price .per { font-size: 13px; color: #666; }
+
+/* --- Buttons --- */
+.btn {
+  width: 100%;
+  border-radius: 8px;
+  padding: 10px 15px;
+  font-weight: 600;
+  cursor: pointer;
+  font-size: 15px;
+  transition: all 0.3s;
+}
+.btn.primary { background: #007bff; color: white; border: none; }
+.btn.primary:hover { background: #0056b3; }
+.btn.outline { background: white; border: 1px solid #007bff; color: #007bff; }
+.btn.outline:hover { background: #eaf3ff; }
+
+/* --- Contact Card --- */
+.contact-line {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #555;
+  font-size: 14px;
+  margin-bottom: 6px;
+}
+.hours { margin-top: 8px; }
+.hour-row { display: flex; justify-content: space-between; font-size: 13px; margin-bottom: 4px; }
+
+/* --- Below Contact Buttons --- */
+.below-contact-buttons { display: flex; gap: 10px; }
+.below-contact-buttons .btn { flex: 1; }
+
+/* Container to handle spacing/alignment */
+.vd-logo-wrapper {
+  margin-bottom: 1rem;
+  display: flex;
+  align-items: center;
+}
+
+/* The Round Image */
+.vd-logo-img {
+  width: 80px;            /* Size of the circle */
+  height: 80px;           /* Size of the circle */
+  border-radius: 50%;     /* Makes it round */
+  object-fit: cover;      /* Ensures image doesn't stretch */
+  border: 3px solid #fff; /* White frame inside shadow */
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1); /* Soft shadow for depth */
+}
+
+/* ======================================= */
+/* --- Responsive : Tablet --- */
+/* ======================================= */
+@media (max-width: 992px) {
+  .vd-main {
+    flex-direction: column;
+  }
+  .vd-right {
+    width: 100%;
+    position: static; /* Ensure it's not sticky on tablet */
+  }
+  .below-contact-buttons {
+    flex-direction: column; /* Stack buttons on tablet */
+  }
+}
+
+/* ======================================= */
+/* --- Responsive : Phone --- */
+/* ======================================= */
+@media (max-width: 600px) {
+  .vd-main {
+    padding: 20px 15px; /* Tighter padding */
+    gap: 20px;
+  }
+  .vd-left {
+    gap: 20px;
+  }
+  
+  .card {
+    padding: 20px; /* Smaller card padding */
+  }
+
+  .vd-banner {
+    height: 250px; /* Shorter banner */
+  }
+  .vd-view-photos {
+    padding: 8px 12px;
+    font-size: 13px;
+    bottom: 15px;
+    right: 15px;
+  }
+  
+  .vd-title-card .vd-title {
+    font-size: 22px; /* Smaller main title */
+  }
+  
+  .info-grid {
+    flex-direction: column; /* Stack info and price blocks */
+  }
+  
+  .amenities-grid {
+    /* Go to a 2-column grid on phones */
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .services-row {
+    flex-direction: column; /* Stack service cards */
+  }
+  .service-card {
+    min-width: 0; /* Allow card to be full width */
+  }
+
+  .rating-summary {
+    flex-direction: column; /* Stack rating number and bars */
+    align-items: center;
+  }
+  .rating-left {
+    text-align: center;
+  }
+  .rating-bars {
+    width: 100%; /* Make bars full width */
+  }
+
+  .review-item {
+    flex-direction: column; /* Stack avatar and review text */
+    align-items: flex-start;
+  }
+  
+  .below-contact-buttons {
+    flex-direction: column; /* Stack buttons */
+  }
+}

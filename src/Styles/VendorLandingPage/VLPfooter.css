@@ -1,0 +1,226 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap');
+
+.VLP-body-footer {
+    background-color: white; /* Dark Background */
+    color: #9CA3AF; /* Light Gray Text */
+    font-family: 'Poppins', sans-serif;
+    padding-top: 4rem;
+}
+
+.VLP-body-footer-content {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr; /* Meelova, Links/Contact, Register Card */
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 1rem 3rem;
+    gap: 2rem;
+    
+}
+
+/* Icon Sizing */
+.VLP-body-icon-size-social { width: 24px; height: 24px; }
+.VLP-body-icon-size-contact { width: 16px; height: 16px; }
+.VLP-body-icon-size-checkmark { width: 16px; height: 16px; }
+
+/* Separators */
+.VLP-body-footer-meelova-col {
+    padding-right: 2rem;
+    border-right: 1px solid darkorange; /* Vertical separator */
+}
+
+.VLP-body-footer-register-col {
+    padding-left: 2rem;
+    border-left: 1px solid darkorange; /* Vertical separator */
+}
+
+/* Line above copyright */
+.VLP-body-footer-separator {
+    width: 100%;
+    height: 1px;
+    background-color: darkorange;
+}
+
+/* Titles and Text */
+.VLP-body-footer-title {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: darkorange;
+    margin-bottom: 1rem;
+}
+
+.VLP-body-contact-title {
+    margin-top: 2rem;
+    
+}
+
+
+.VLP-body-footer-description {
+    font-size: 0.875rem;
+    margin-bottom: 1.5rem;
+    line-height: 1.5;
+    color: black;
+}
+
+/* Social Links */
+.VLP-body-social-links {
+    display: flex;
+    gap: 1rem;
+    
+    
+}
+
+.VLP-body-social-link {
+    color: #000;
+    width: 32px;
+    height: 32px;   
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid black;
+    border-radius: 0.25rem;
+    transition: background-color 0.2s;
+    
+}
+
+.VLP-body-social-link:hover {
+    background-color: rgba(156, 163, 175, 0.1);
+    color: black;
+}
+
+/* Utility Links and Contact Details */
+.VLP-body-footer-links a,
+.VLP-body-contact-detail {
+    display: block;
+    color: black;
+    text-decoration: none;
+    font-size: 0.875rem;
+    margin-bottom: 0.5rem;
+    transition: color 0.2s;
+}
+
+.VLP-body-footer-links a:hover {
+    color: black;
+}
+
+.VLP-body-contact-detail {
+    display: flex;
+    align-items: center;
+    color: black;
+}
+
+.VLP-body-contact-detail svg {
+    margin-right: 0.5rem;
+}
+
+
+/* Register Box (White Card in Footer) */
+.VLP-body-register-card {
+    background-color: #FFFFFF;
+    color: #000000;
+    border-radius: 0.75rem;
+    padding: 1.5rem;
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+}
+
+.VLP-body-register-title {
+    font-size: 1.25rem;
+    font-weight: 700;
+    margin-bottom: 1rem;
+    color: #111827;
+}
+
+.VLP-body-register-benefit {
+    display: flex;
+    align-items: center;
+    font-size: 0.875rem;
+    margin-bottom: 0.75rem;
+}
+
+.VLP-body-register-benefit svg {
+    margin-right: 0.5rem;
+    flex-shrink: 0;
+}
+
+.VLP-body-register-btn {
+    width: 100%;
+    padding: 0.75rem;
+    background-color: #FF7F41;
+    color: #FFFFFF;
+    border: none;
+    border-radius: 0.5rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.2s;
+    margin-top: 1rem;
+}
+
+.VLP-body-register-btn:hover {
+    background-color: #E66A30;
+}
+
+/* Copyright Section */
+.VLP-body-copyright {
+    text-align: center;
+    font-size: 0.75rem;
+    padding: 1.5rem 0;
+    color: #6B7280; /* Slightly lighter gray for copyright */
+}
+
+
+/* --- RESPONSIVENESS (MEDIA QUERIES) --- */
+
+/* Tablet/Small Desktop (max-width 1024px) */
+@media (max-width: 1024px) {
+    .VLP-body-footer-content {
+        grid-template-columns: 1fr 1fr;
+        padding: 0 1.5rem 3rem;
+    }
+
+    /* Meelova column spans full width, no vertical line, adds horizontal line */
+    .VLP-body-footer-meelova-col {
+        border-right: none;
+        padding-right: 0;
+        grid-column: 1 / -1;
+        border-bottom: 1px solid #374151;
+        padding-bottom: 2rem;
+    }
+
+    /* Register column spans full width, no vertical line */
+    .VLP-body-footer-register-col {
+        padding-left: 0;
+        border-left: none;
+        grid-column: 1 / -1;
+        margin-top: 1rem;
+    }
+
+    /* Adjust the links/contact column (which is now VLP-body-footer-center-col) */
+    .VLP-body-footer-center-col {
+        padding-right: 1rem; /* keep it aligned with the left links */
+    }
+}
+
+/* Mobile (max-width 640px) */
+@media (max-width: 640px) {
+    .VLP-body-footer{
+        padding-top: 0.5rem;
+    }
+
+    .VLP-body-footer-content {
+        grid-template-columns: 1fr; /* Single column layout */
+        padding: 0 1rem 3rem;
+        gap: 0rem;
+    }
+
+    /* Links/Contact column needs top separation if it follows the Meelova block */
+    .VLP-body-footer-center-col {
+      border-top: 1px solid #374151;
+      padding-top: 0rem;
+      padding-right: 0;
+    }
+    .VLP-body-footer-meelova-col {
+        border-bottom: 0px solid #374151;
+        padding-bottom: 0rem;
+    }
+
+    /* Register column already handles full width */
+}

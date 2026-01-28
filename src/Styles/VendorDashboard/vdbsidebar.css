@@ -1,0 +1,132 @@
+.sidebar {
+    width: var(--sidebar-width);
+    background-color: var(--white);
+    border-right: 1px solid var(--border-color);
+    display: flex;
+    flex-direction: column;
+    padding: 24px 0;
+    height: 100vh;
+
+    /* ✅ FIXED BEHAVIOR */
+    position: sticky;
+    top: 0;
+    flex-shrink: 0;
+}
+
+/* ================= LOGO ================= */
+.sidebar-logo {
+    padding: 0 24px 32px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.logo-icon {
+    width: 32px;
+    height: 32px;
+}
+
+.logo-text-wrapper {
+    display: flex;
+    flex-direction: column;
+}
+
+.logo-main {
+    color: var(--primary-orange);
+    font-size: 24px;
+    font-weight: 800;
+    line-height: 1;
+}
+
+.logo-sub {
+    color: var(--text-light);
+    font-size: 10px;
+    font-weight: 500;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    margin-top: 4px;
+}
+
+/* ================= NAV ================= */
+.sidebar-nav {
+    flex: 1;
+    padding: 0 16px;
+}
+
+.nav-item {
+    display: flex;
+    align-items: center;
+    padding: 12px 16px;
+    margin-bottom: 8px;
+    border-radius: var(--radius-md);
+    color: var(--text-gray);
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.25s ease;
+}
+
+.nav-item svg {
+    margin-right: 12px;
+    width: 20px;
+    height: 20px;
+}
+
+.nav-item:hover {
+    background-color: rgba(255, 112, 67, 0.08);
+    color: var(--primary-orange);
+}
+
+.nav-item.active {
+    background: var(--primary-gradient);
+    color: var(--white);
+    box-shadow: 0 4px 12px rgba(255, 112, 67, 0.25);
+}
+
+.nav-badge {
+    margin-left: auto;
+    background-color: var(--danger);
+    color: #fff;
+    font-size: 10px;
+    padding: 2px 6px;
+    border-radius: 10px;
+}
+
+/* ================= FOOTER ================= */
+.sidebar-footer {
+    padding: 16px;
+    border-top: 1px solid var(--border-color);
+    margin: 0 16px;
+}
+
+.user-profile {
+    display: flex;
+    align-items: center;
+    padding: 8px;
+    background-color: var(--bg-light);
+    border-radius: var(--radius-md);
+    cursor: pointer;
+}
+
+.user-avatar {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    margin-right: 12px;
+    object-fit: cover;
+}
+
+.user-info h4 {
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--text-dark);
+}
+
+.user-info p {
+    font-size: 12px;
+    color: var(--text-gray);
+}
+
+.chevron-down {
+    margin-left: auto;
+    color: var(--text-light);
+}

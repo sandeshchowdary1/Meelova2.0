@@ -1,0 +1,26 @@
+/* ================= ROOT DASHBOARD LAYOUT ================= */
+.dashboard-container {
+    display: flex;
+    min-height: 100vh;
+    width: 100%;
+    background-color: #FAFAFA;
+}
+
+/* ================= CONTENT AREA ================= */
+.content-wrapper {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    background-color: #FAFAFA;
+
+    /* ❌ REMOVE manual spacing hacks */
+    margin-left: 0;
+    width: auto;
+}
+
+/* ================= PAGE CONTENT ================= */
+.main-content {
+    flex: 1;
+    padding: 24px 32px;
+    overflow-y: auto;
+}

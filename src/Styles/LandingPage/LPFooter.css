@@ -1,0 +1,149 @@
+/* Main footer section */
+.lp-footer-section {
+  background-color: #000;
+  color: #a0a0a0; /* Light gray for text */
+  padding: 4rem 2rem 0 2rem; /* Padding at the top, 0 at bottom */
+  font-family: Arial, sans-serif;
+  width: 100%;
+  box-sizing: border-box;
+  text-align: left;
+}
+
+/* 3-column container */
+.lp-footer-container {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap; /* Allows columns to stack on mobile */
+  gap: 2rem;
+  max-width: 1200px;
+  margin: 0 auto 3rem auto; /* Auto margins for centering, space at bottom */
+}
+
+/* General column styles */
+.lp-footer-column {
+  flex: 1; /* Each column tries to take equal space */
+  min-width: 250px; /* Minimum width before stacking */
+  display: flex;
+  flex-direction: column;
+}
+
+/* Column 1: Brand */
+.lp-footer-brand-name {
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: #ff7f41; /* Orange color */
+  text-decoration: none;
+  margin-bottom: 0.5rem;
+}
+
+.lp-footer-tagline {
+  font-size: 1rem;
+  color: #fff;
+  margin: 0 0 1rem 0;
+}
+
+.lp-footer-social-icons {
+  display: flex;
+  gap: 1rem;
+
+}
+
+.lp-footer-social-icons a {
+  color: orange;
+  font-size: 1.5rem;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+
+
+/* Column 2: Quick Links */
+.lp-footer-title {
+  font-size: 1.3rem;
+  font-weight: 700;
+  color: #fff;
+  margin-top: 0;
+  margin-bottom: 1.5rem;
+}
+
+.lp-footer-links a {
+  color: #a0a0a0;
+  text-decoration: none;
+  font-size: 1rem;
+  margin-bottom: 0.75rem;
+  transition: color 0.3s ease;
+}
+
+.lp-footer-links a:hover {
+  color: black
+}
+
+/* Column 3: Get In Touch */
+.lp-footer-contact-item {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  color: black;
+  text-decoration: none;
+  font-size: 1rem;
+  margin-bottom: 1rem;
+  transition: color 0.3s ease;
+}
+
+.lp-footer-contact-item:hover {
+  color: black;
+}
+
+.lp-footer-contact-item svg {
+  font-size: 1.2rem;
+  flex-shrink: 0;
+}
+
+.lp-footer-cta-button {
+  background-color: #f39c12; /* Yellow-orange from screenshot */
+  color: #000;
+  font-weight: 700;
+  text-align: center;
+  text-decoration: none;
+  padding: 0.9rem 1.5rem;
+  border-radius: 50px;
+  margin-top: 1rem;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.lp-footer-cta-button:hover {
+  background-color: #e68e00;
+  transform: scale(1.02);
+}
+
+/* Copyright Bar */
+.lp-footer-copyright-bar {
+  border-top: 1px solid #444; /* Horizontal line */
+  padding: 1.5rem 2rem;
+  text-align: center;
+  color: black;
+  font-weight: bold;
+}
+
+.lp-footer-copyright-bar p {
+  margin: 0;
+  font-size: 0.9rem;
+  
+}
+
+/* --- Mobile Responsive --- */
+@media (max-width: 768px) {
+  .lp-footer-container {
+    flex-direction: column; /* Stack columns */
+    align-items: flex-start; /* Align all content to the left */
+  }
+
+  .lp-footer-column {
+    min-width: 100%; /* Each column takes full width */
+  }
+
+  .lp-footer-cta-button {
+    max-width: 300px; /* Prevent button from being too wide */
+  }
+}
+

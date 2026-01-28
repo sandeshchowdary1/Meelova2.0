@@ -1,0 +1,145 @@
+.U-Profile {
+    margin-top: 50px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  font-family: Arial, sans-serif;
+}
+
+.U-profileimg {
+  width: 250px;
+  height: 250px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 30px;
+}
+
+.U-ProfileNames {
+    margin-top: 30px;
+  width: 400px;
+}
+
+.U-P-fields {
+  margin-bottom: 25px;
+  text-align: left;
+}
+
+.U-P-namesheadings {
+  font-size: 30px;
+  font-weight: 600;
+  margin-bottom: 8px;
+  display: block;
+}
+
+.U-P-input-wrapper {
+  position: relative;
+  width: 100%;
+}
+
+.U-P-inputblanks {
+  width: 100%;
+  height: 40px;
+  font-size: 18px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  outline: none;
+}
+
+.U-P-inputblanks:focus {
+  border-color: #666;
+}
+
+.U-P-input-icon {
+  position: absolute;
+  right: 0px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 22px;
+  height: 22px;
+  cursor: pointer;
+  opacity: 0.6;
+  transition: opacity 0.2s ease;
+}
+
+.U-P-input-icon:hover {
+  opacity: 1;
+}
+
+.U-P-changePasswordbutton{
+    font-size: 20px;
+    font-weight: bold;
+    background-color: orange;
+    width: 350px;
+    height: 50px;
+}
+
+.U-P-logoutbutton{
+    margin-top: 40px;
+    font-size: 20px;
+    font-weight: bold;
+    width: 150px;
+    height: 40px;
+}
+
+
+@media (max-width: 768px) {
+  .U-profileimg {
+    width: 180px;
+    height: 180px;
+  }
+
+  .U-P-namesheadings {
+    font-size: 20px;
+  }
+
+  .U-P-inputblanks {
+    font-size: 16px;
+    height: 38px;
+  }
+
+  .U-P-changePasswordbutton {
+    width: 80%;
+    font-size: 17px;
+  }
+}
+
+/* Mobile devices */
+@media (max-width: 480px) {
+  .U-Profile {
+    margin-top: 20px;
+    padding: 10px;
+  }
+
+  .U-profileimg {
+    width: 150px;
+    height: 150px;
+  }
+
+  .U-ProfileNames {
+    width: 100%;
+  }
+
+  .U-P-namesheadings {
+    font-size: 18px;
+  }
+
+  .U-P-inputblanks {
+    font-size: 15px;
+    height: 36px;
+  }
+
+.U-P-changePasswordbutton {
+  width: 100%;
+  font-size: 16px;
+  height: 45px;
+}
+
+
+
+  .U-P-logoutbutton {
+    width: 70%;
+    height: 40px;
+    font-size: 16px;
+  }
+}

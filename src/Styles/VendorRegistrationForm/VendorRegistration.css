@@ -1,0 +1,157 @@
+.vendor-wrapper {
+  background: #fff;
+  padding: 40px 20px;
+}
+
+.vendor-wrapper h2 {
+  text-align: center;
+  font-size: 32px;
+  margin-bottom: 50px;
+}
+
+/* TIMELINE */
+.timeline-container {
+  display: flex;
+  max-width: 900px;
+  margin: 0 auto 40px;
+  justify-content: space-between;
+  position: relative;
+}
+
+.timeline-step {
+  flex: 1;
+  text-align: center;
+  position: relative;
+}
+
+.timeline-icon {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background: #f0f0f0;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+.timeline-icon.active {
+  background: #ff7a00;
+  color: #fff;
+}
+
+.timeline-label {
+  margin-top: 8px;
+  font-size: 13px;
+}
+
+.timeline-line {
+  position: absolute;
+  top: 24px;
+  left: 50%;
+  right: -50%;
+  height: 3px;
+  background: #e5e5e5;
+}
+
+.timeline-step:last-child .timeline-line {
+  display: none;
+}
+
+/* FORM CARD */
+.form-container {
+  max-width: 900px;
+  margin: auto;
+  background: #fff;
+  border: 1px solid #e6e6e6;
+  border-radius: 10px;
+  padding: 30px;
+}
+
+.form-container h3 {
+  margin-bottom: 25px;
+}
+
+.vendor-form {
+  display: grid;
+  gap: 20px;
+}
+
+.form-group label {
+  font-size: 14px;
+  font-weight: 500;
+  margin-bottom: 6px;
+  display: block;
+}
+
+.vendor-form input,
+.vendor-form select,
+.vendor-form textarea {
+  width: 100%;
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid #e2e2e2;
+}
+
+.vendor-form textarea {
+  resize: vertical;
+}
+
+.vendor-form small {
+  font-size: 12px;
+  color: #777;
+  margin-top: 4px;
+  display: block;
+}
+
+.two-column {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+/* NAVIGATION */
+.form-navigation {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 40px;
+  border-top: 1px solid #eee;
+  padding-top: 20px;
+}
+
+.btn-primary {
+  background: #ff7a00;
+  color: #fff;
+  border: none;
+  padding: 10px 22px;
+  border-radius: 6px;
+}
+
+.btn-secondary {
+  background: #fff;
+  border: 1px solid #ddd;
+  padding: 10px 22px;
+  border-radius: 6px;
+}
+
+.btn-secondary:disabled {
+  opacity: 0.6;
+}
+
+/* MOBILE */
+@media (max-width: 768px) {
+  .two-column {
+    grid-template-columns: 1fr;
+  }
+
+  .form-navigation {
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .btn-primary,
+  .btn-secondary {
+    width: 100%;
+  }
+}

@@ -1,0 +1,27 @@
+.notfound-container {
+    display: flex;
+    min-height: 100vh;
+    align-items: center;
+    justify-content: center;
+    background-color: var(--bg-light);
+    text-align: center;
+}
+
+.notfound-content h1 {
+    font-size: 64px;
+    font-weight: 800;
+    color: var(--primary-orange);
+    margin-bottom: 16px;
+}
+
+.notfound-content p {
+    font-size: 20px;
+    color: var(--text-gray);
+    margin-bottom: 24px;
+}
+
+.notfound-content a {
+    color: var(--primary-orange);
+    font-weight: 700;
+    text-decoration: underline;
+}

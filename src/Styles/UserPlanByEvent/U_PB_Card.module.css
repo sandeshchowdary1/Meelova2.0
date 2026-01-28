@@ -1,0 +1,117 @@
+/* --- Card Container --- */
+.upb-card-container {
+  width: 100%;
+  max-width: 320px;
+  border: 1px solid #ddd;
+  border-radius: 12px;
+  overflow: hidden;
+  background-color: white;
+  box-shadow: 0 3px 6px rgba(0, 0, 0, 0.08);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.upb-card-container:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.12);
+}
+
+/* --- Image Section --- */
+.upb-card-image-box {
+  width: 100%;
+  height: 180px; /* Adjusted height for proportional layout */
+  overflow: hidden;
+  position: relative;
+}
+
+.upb-card-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+/* --- Card Content --- */
+.upb-card-details {
+  padding: 14px;
+}
+.upb-card-view-link {
+  text-decoration: none;
+  color: inherit;
+}
+.upb-card-header {
+  font-size: 16px;
+  font-weight: 700;
+  color: #222;
+  margin-bottom: 6px;
+}
+
+.upb-card-rating {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 13px;
+  color: #ff9900;
+  margin-bottom: 6px;
+}
+
+.upb-card-location {
+  color: #777;
+  font-size: 12px;
+}
+
+.upb-card-description {
+  font-size: 13px;
+  color: #555;
+  margin-bottom: 12px;
+}
+
+/* --- Buttons --- */
+.upb-card-actions {
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.upb-card-view-details {
+  flex-grow: 1;
+  padding: 8px 10px;
+  border: 1px solid #ff9900;
+  background-color: white;
+  color: #ff9900;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 12px;
+  font-weight: 600;
+  transition: all 0.2s;
+}
+
+.upb-card-get-quote {
+  flex-grow: 1;
+  padding: 8px 10px;
+  background-color: #ff9900;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 12px;
+  font-weight: bold;
+  transition: all 0.2s;
+}
+
+.upb-card-view-details:hover {
+  background-color: #fff6e5;
+}
+
+.upb-card-get-quote:hover {
+  background-color: #e68a00;
+}
+
+/* --- Responsive Layout --- */
+@media (max-width: 768px) {
+  .upb-card-container {
+    max-width: 100%;
+  }
+  .upb-card-image-box {
+    height: 160px;
+  }
+}

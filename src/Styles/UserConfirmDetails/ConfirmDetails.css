@@ -1,0 +1,72 @@
+.confirmDetails-container {
+  display: flex;
+  justify-content: Center;
+  align-items:Center;
+  height: 90vh;
+  background-color: hsl(0, 0%, 98%);
+}
+.confirmDetails-submit-link {
+  text-decoration: none;
+  color: inherit;
+}
+.confirmDetails-card {
+  background: #fff;
+  padding: 30px 40px;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  width: 400px;
+}
+
+.confirmDetails-title {
+  font-size: 1.5rem;
+  font-weight: 700;
+  margin-bottom: 10px;
+
+}
+
+.confirmDetails-underline {
+  width: 180px;
+  height: 3px;
+  background-color: #ff7b00;
+  margin-bottom: 25px;
+}
+
+.confirmDetails-label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 5px;
+  color: #333;
+}
+
+.confirmDetails-input {
+  width: 100%;
+  padding: 8px 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  margin-bottom: 15px;
+  outline: none;
+  transition: border-color 0.3s;
+}
+
+.confirmDetails-input:focus {
+  border-color: #ff7b00;
+}
+
+.confirmDetails-submit-btn {
+  display: block;
+  margin: 10px auto 0;
+  background-color: #ff7b00;
+  color: #fff;
+  font-weight: 600;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  justify-content:right;
+}
+
+.confirmDetails-submit-btn:hover {
+  background-color: #e56d00;
+   
+}

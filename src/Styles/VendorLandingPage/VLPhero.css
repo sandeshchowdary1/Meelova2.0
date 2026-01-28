@@ -1,0 +1,245 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap');
+
+.vlp-hero-container {
+  position: relative; /* important */
+  background-image: url("../../Images/VLP/VendorHeroBanner.png"); /* your image */
+  background-size: cover;
+  background-position: center;
+  font-family: 'Poppins', sans-serif;
+  padding: 60px 20px;
+  display: flex;
+  justify-content: center;
+}
+
+/* 🌑 DIM OVERLAY */
+.vlp-hero-container::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(255, 255, 255, 0.80);  /* to control dim */
+  z-index: 1;
+}
+
+/* Keep content above the overlay */
+.vlp-hero-content {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  max-width: 1100px;
+  width: 100%;
+  flex-wrap: wrap;
+}
+
+
+/* LEFT */
+
+.vlp-hero-text {
+  flex: 1;
+  min-width: 280px;
+  padding-right: 40px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+/* Remove default margins */
+.vlp-hero-text h1,
+.vlp-hero-text h2,
+.vlp-hero-text p {
+  margin: 0;
+}
+
+.vlp-hero-title-prefix {
+  font-size: 50px;
+  font-weight: bold;
+  color: darkorange;
+  line-height: 1;
+  margin-bottom: 6px;
+}
+
+.vlp-hero-main {
+  font-size: 56px;
+  font-weight: 700;
+  line-height: 1.1;
+  margin: 4px 0;
+}
+
+.vlp-hero-dynamic {
+  font-size: 53px;
+  animation: fadeSlide 1s ease;
+  
+}
+
+@keyframes fadeSlide {
+  0% { opacity: 0; transform: translateY(10px); }
+  100% { opacity: 1; transform: translateY(0); }
+}
+
+.vlp-hero-subtitle {
+  font-size: 52px;
+  font-weight: bold;
+  color: darkorange;
+  margin-top: 6px;
+  margin-bottom: 10px;
+}
+
+.vlp-hero-description {
+  font-size: 1rem;
+  color: rgb(5, 5, 5);
+ 
+  margin-top: 6px;
+  max-width: 460px;
+  line-height: 1.6;
+}
+
+/* RIGHT */
+
+.vlp-hero-register {
+  flex: 0.8;
+  min-width: 280px;
+  display: flex;
+  justify-content: center;
+}
+
+.vlp-hero-register-box {
+  background: #fff;
+  border-radius: 16px;
+  padding: 45px 50px;        /* ⬅ bigger inside spacing */
+  width: 100%;
+  max-width: 420px;         /* ⬅ controls box size */
+        /* ⬅ makes it tall & prominent */
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;  /* ⬅ center content vertically */
+}
+
+
+.vlp-hero-register-title {
+  font-size: 1.25rem;
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+
+.vlp-hero-features {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  margin-bottom: 25px;
+}
+
+.vlp-hero-feature-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-weight: 500;
+  font-size: 0.95rem;
+}
+
+.vlp-hero-check-icon {
+  width: 20px;
+  height: 20px;
+  color: #FF7F41;
+}
+
+.vlp-hero-register-btn {
+  background-color: #FF7F41;
+  color: #fff;
+  border: none;
+  padding: 10px 24px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: 600;
+  width: 100%;
+  transition: 0.3s ease;
+}
+
+.vlp-hero-register-btn:hover {
+  background-color: #ff955f;
+}
+
+/* =======================
+   📱 MOBILE RESPONSIVE
+======================= */
+
+@media (max-width: 900px) {
+
+  .vlp-hero-container {
+    padding: 40px 16px;
+  }
+
+  .vlp-hero-content {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .vlp-hero-text {
+    padding-right: 0;
+    align-items: center;
+    margin-bottom: 30px;
+  }
+
+  .vlp-hero-title-prefix {
+    font-size: 36px;
+  }
+
+  .vlp-hero-main {
+    font-size: 40px;
+  }
+
+  .vlp-hero-dynamic {
+    font-size: 38px;
+  }
+
+  .vlp-hero-subtitle {
+    font-size: 36px;
+  }
+
+  .vlp-hero-description {
+    font-size: 0.95rem;
+    max-width: 100%;
+  }
+
+  .vlp-hero-register {
+    width: 100%;
+  }
+
+  .vlp-hero-register-box {
+    max-width: 100%;
+    padding: 30px 24px;
+  }
+}
+
+/* Small phones */
+@media (max-width: 480px) {
+
+  .vlp-hero-title-prefix {
+    font-size: 30px;
+  }
+
+  .vlp-hero-main {
+    font-size: 34px;
+  }
+
+  .vlp-hero-dynamic {
+    font-size: 32px;
+  }
+
+  .vlp-hero-subtitle {
+    font-size: 30px;
+  }
+
+  .vlp-hero-description {
+    font-size: 0.9rem;
+  }
+
+  .vlp-hero-register-title {
+    font-size: 1.1rem;
+  }
+
+  .vlp-hero-feature-item {
+    font-size: 0.9rem;
+  }
+}

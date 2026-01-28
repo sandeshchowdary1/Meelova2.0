@@ -1,0 +1,102 @@
+.performance-page {
+    /* page specific styles if any */
+}
+
+.dark-card {
+    background: #1A202C;
+    border-radius: 16px;
+    padding: 12px 24px;
+    color: white;
+    margin-bottom: 16px;
+    position: relative;
+    max-width: 100%;
+}
+
+.score-badge {
+    background: rgba(255, 112, 67, 0.2);
+    color: #FFB39F;
+    padding: 4px 12px;
+    border-radius: 12px;
+    font-size: 12px;
+    display: inline-block;
+    margin-bottom: 8px;
+}
+
+.score-main {
+    display: flex;
+    align-items: baseline;
+    gap: 8px;
+    margin-bottom: 2px;
+}
+
+.score-number {
+    font-size: 36px;
+    font-weight: 800;
+}
+
+.score-total {
+    font-size: 18px;
+    color: var(--text-light);
+}
+
+.progress-container {
+    margin: 24px 0;
+}
+
+.progress-bar {
+    height: 8px;
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 4px;
+    overflow: hidden;
+}
+
+.progress-fill {
+    height: 100%;
+    background: var(--primary-orange);
+    width: 92%;
+}
+
+.progress-labels {
+    display: flex;
+    justify-content: space-between;
+    font-size: 12px;
+    margin-top: 8px;
+    color: var(--text-light);
+}
+
+.trophy-icon {
+    position: absolute;
+    top: 32px;
+    right: 32px;
+    width: 60px;
+    height: 60px;
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--primary-orange);
+}
+
+.perf-notif {
+    background: #FFF5F1;
+    border-left: 4px solid var(--primary-orange);
+    border-radius: var(--radius-md);
+    padding: 24px;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    margin-bottom: 40px;
+}
+
+.perf-notif-icon {
+    width: 48px;
+    height: 48px;
+    background: white;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--primary-orange);
+    box-shadow: var(--shadow-sm);
+}

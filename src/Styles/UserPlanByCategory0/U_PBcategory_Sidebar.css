@@ -1,0 +1,280 @@
+/* U_PBcategory_Sidebar.css */
+
+.u-pb-category-sidebar-container {
+  width: 300px; /* Width for the sidebar */
+  padding: 20px;
+  background-color: #fff;
+  border-right: 1px solid #eee;
+  box-sizing: border-box;
+  flex-shrink: 0;
+  /* Added for mobile animation */
+  transition: transform 0.3s ease-in-out;
+  position: relative;
+}
+
+/* --- Header Section (Search & Date) --- */
+.u-pb-category-sidebar-header {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 25px;
+}
+
+.u-pb-category-search-location-btn, .u-pb-category-date-time-btn {
+  padding: 8px 15px;
+  border: 1px solid #ccc;
+  border-radius: 20px;
+  background-color: #f8f8f8;
+  color: #555;
+  font-size: 14px;
+  cursor: pointer;
+  flex-grow: 1;
+  margin-right: 10px;
+}
+
+.u-pb-category-date-time-btn {
+  margin-right: 0;
+}
+
+/* --- General Filter Section Styles --- */
+.u-pb-category-sidebar-container h2 {
+  font-size: 18px;
+  color: #333;
+  margin-bottom: 15px;
+  font-weight: 500;
+}
+
+.u-pb-category-filter-section {
+  margin-bottom: 30px;
+}
+
+.u-pb-category-filter-section h3 {
+  font-size: 14px;
+  color: #000;
+  font-weight: bold;
+  margin-bottom: 15px;
+}
+
+/* Event Type and Amenities Checkbox/Radio Styles */
+.u-pb-category-checkbox-group label {
+  display: block;
+  margin-bottom: 10px;
+  font-size: 16px;
+  color: #555;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+}
+
+.u-pb-category-checkbox-group input[type="radio"],
+.u-pb-category-checkbox-group input[type="checkbox"] {
+  margin-right: 10px;
+  /* Custom styling for the radio/checkbox to match the image */
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  appearance: none;
+  width: 18px;
+  height: 18px;
+  border: 2px solid #ccc;
+  border-radius: 50%; /* Make radios circular */
+  outline: none;
+  cursor: pointer;
+}
+
+.u-pb-category-checkbox-group input[type="radio"]:checked {
+  border-color: #ff5722; /* Accent color for checked state */
+  background-color: #ff5722;
+  box-shadow: inset 0 0 0 4px #fff;
+}
+
+.u-pb-category-checkbox-group input[type="checkbox"] {
+  border-radius: 4px; /* Make checkboxes square */
+}
+
+.u-pb-category-checkbox-group input[type="checkbox"]:checked {
+  border-color: #ff5722;
+  background-color: #ff5722;
+  /* Simple checkmark appearance for example */
+  position: relative;
+}
+
+.u-pb-category-checkbox-group input[type="checkbox"]:checked::before {
+  content: '✓';
+  position: absolute;
+  color: white;
+  font-weight: bold;
+  font-size: 14px;
+  top: -2px;
+  left: 3px;
+}
+
+
+/* --- Price Range Slider & Inputs --- */
+.u-pb-category-price-slider-area {
+  padding: 0 10px;
+}
+
+.u-pb-category-price-range-slider {
+  width: 100%;
+  -webkit-appearance: none;
+  appearance: none;
+  height: 8px;
+  background: #ddd;
+  border-radius: 4px;
+  margin-bottom: 10px;
+  cursor: pointer;
+}
+
+.u-pb-category-price-range-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  background: #ff5722; /* Accent color for the thumb */
+  cursor: pointer;
+  margin-top: -5px; /* Adjust to sit on the track */
+}
+
+.u-pb-category-price-labels {
+  display: flex;
+  justify-content: space-between;
+  font-size: 12px;
+  color: #777;
+  margin-bottom: 15px;
+}
+
+.u-pb-category-price-inputs {
+  display: flex;
+  justify-content: space-between;
+}
+
+.u-pb-category-price-inputs input {
+  width: 45%;
+  padding: 8px 5px;
+  text-align: center;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  font-size: 14px;
+}
+
+/* --- Action Buttons --- */
+.u-pb-category-sidebar-actions {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 40px;
+}
+
+.u-pb-category-clear-all-btn, .u-pb-category-apply-filters-btn {
+  padding: 10px 15px;
+  border: none;
+  border-radius: 5px;
+  font-size: 16px;
+  cursor: pointer;
+  font-weight: 500;
+  width: 48%;
+}
+
+.u-pb-category-clear-all-btn {
+  background-color: white;
+  color: #333;
+  border: 1px solid #ccc;
+}
+
+.u-pb-category-apply-filters-btn {
+  background-color: #ff5722; /* Orange accent color */
+  color: white;
+}
+
+
+/* =========================== */
+/* === NEW MOBILE/RESPONSIVE STYLES === */
+/* =========================== */
+
+/* --- Mobile-Only Elements (Hidden by default) --- */
+.u-pb-category-sidebar-close-btn {
+  display: none; /* Hidden on desktop */
+  position: absolute;
+  top: 15px;
+  right: 20px;
+  font-size: 1.8rem;
+  color: #888;
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+/* --- Mobile View (Slide-in Menu) --- */
+@media (max-width: 768px) {
+  /* 1. Hide the sidebar from its normal layout position */
+  /* .u-pb-category-page-container > .u-pb-category-sidebar-container {
+    display: none;
+  } */
+
+  /* 2. Define the mobile sidebar's base style (off-screen) */
+  .u-pb-category-sidebar-container {
+    display: block;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 300px; /* Width of the slide-in menu */
+    max-width: 90%;
+    height: 100vh;
+    background: white;
+    z-index: 1000;
+    transform: translateX(-100%); /* Start off-screen */
+    overflow-y: auto; /* Allow filters to scroll */
+    padding: 20px;
+    box-shadow: 0 0 20px rgba(0,0,0,0.2);
+    border-right: none; /* Remove desktop border */
+  }
+
+  /* 3. Define the "open" state for the mobile sidebar */
+  .u-pb-category-sidebar-container.u-pb-category-sidebar-mobile-open {
+    transform: translateX(0); /* Slide it on-screen */
+  }
+
+  /* 4. Show the close button only on the mobile sidebar */
+  .u-pb-category-sidebar-close-btn {
+    display: block;
+  }
+  
+  /* 5. Adjust title for close button */
+  .u-pb-category-sidebar-container h2 {
+    padding-top: 30px;
+  }
+}
+
+/* --- Small Mobile View (Stacking filters) --- */
+@media (max-width: 480px) {
+  /* Stack buttons in sidebar */
+  .u-pb-category-sidebar-header {
+    flex-direction: column;
+    gap: 10px;
+  }
+  .u-pb-category-search-location-btn, .u-pb-category-date-time-btn {
+    width: 100%;
+    margin-right: 0;
+    box-sizing: border-box; /* Ensure padding doesn't break width */
+  }
+
+  .u-pb-category-price-inputs {
+    flex-direction: column;
+    gap: 10px;
+  }
+  .u-pb-category-price-inputs input {
+    width: 100%;
+    box-sizing: border-box; /* Ensure padding doesn't break width */
+  }
+
+  .u-pb-category-sidebar-actions {
+    flex-direction: column;
+    gap: 10px;
+  }
+  .u-pb-category-clear-all-btn, .u-pb-category-apply-filters-btn {
+    width: 100%;
+    box-sizing: border-box; /* Ensure padding doesn't break width */
+  }
+  .u-pb-category-apply-filters-btn {
+    order: -1; /* Move "Apply" button to the top */
+  }
+}

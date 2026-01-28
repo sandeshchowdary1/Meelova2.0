@@ -1,0 +1,413 @@
+/* --- "Steps of Process" Styles --- */
+
+/* Main section container */
+.lp-process-section {
+  width: 100%;
+  padding: 4rem 2rem; /* Ample padding top/bottom */
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+  background-color: #fff;
+  text-align: center; /* Center the title and process container */
+}
+
+/* Section title */
+.lp-process-title {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #54332a; /* Dark brown from your theme */
+  margin-bottom: 3rem; /* Space below the title */
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+/* Container for all steps and arrows */
+.lp-process-container {
+  display: flex;
+  justify-content: center; /* Center horizontally */
+  align-items: flex-start; /* Align steps to the top (for text alignment) */
+  flex-wrap: wrap; /* Allow wrapping on smaller screens */
+  /* gap: 1.5rem; Space between steps and arrows */
+}
+
+/* Individual step container */
+.lp-process-step {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  max-width: 160px; /* Limit width of each step for better text flow */
+}
+
+/* Circular icon frame */
+.lp-process-icon-frame {
+  width: 90px;
+  height: 90px;
+  /* border: 2px solid #ff7f41; Orange border */
+  border-radius: 50%; 
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 1rem; /* Space between icon and text */
+  box-shadow: 0 2px 8px rgba(255, 127, 65, 0.2); /* Subtle shadow */
+}
+
+/* Icon inside the frame */
+.lp-process-icon {
+  color: #ff7f41; /* Orange color for the icon */
+  font-size: 2.5rem; /* Adjust icon size */
+}
+.lp-process-icon-img {
+  width: 115px;  /* Adjust size as needed */
+  height: 115px; /* Adjust size as needed */
+  object-fit: contain; /* Ensures the whole image fits */
+}
+/* Step description text */
+.lp-process-text {
+  font-size: 0.95rem;
+  color: #333;
+  line-height: 1.4;
+  margin: 0;
+  font-weight: 700;
+}
+
+/* Arrow between steps */
+.lp-process-arrow {
+  font-size: 2.5rem; /* Large arrow */
+  color: #000; /* Gray color */
+  margin: 1.5rem 0.5rem 0 0.5rem; /* Space around arrow, align with icon frame top */
+  align-self: flex-start; /* Align arrow to the top of the flex container */
+  font-weight: 900; /* Makes arrow bold */
+}
+
+
+/* --- Mobile Responsiveness (Steps of Process) --- */
+@media (max-width: 768px) {
+  .lp-process-title {
+    font-size: 1.6rem;
+    margin-bottom: 2rem;
+  }
+  .lp-process-step {
+    gap: 15px;
+  }
+  .lp-process-container {
+    flex-direction: column; /* Stack steps vertically */
+    align-items: center; /* Center items when stacked */
+  }
+
+  .lp-process-step {
+    flex-direction: row;
+    max-width: 300px; /* Allow steps to take more width */
+  }
+
+  .lp-process-arrow {
+    transform: rotate(90deg); /* Rotate arrow to point down */
+    margin: 1rem 0; /* Adjust margin for vertical flow */
+    font-size: 2.5rem;
+    align-self: center;
+  }
+}
+
+@media (max-width: 480px) {
+  .lp-process-section {
+    padding: 2.5rem 1rem;
+  }
+  .lp-process-title {
+    font-size: 1.4rem;
+  }
+  .lp-process-step{
+       gap: 15px;
+    max-width: 210px; /* Allow steps to take more width */
+
+  }
+  .lp-process-icon-frame {
+    width: 70px;
+    height: 70px;
+  }
+  .lp-process-icon {
+    font-size: 2rem;
+  }
+  .lp-process-text {
+    font-size: 0.85rem;
+  }
+  .lp-process-arrow {
+    font-size: 2rem;
+  }
+}
+
+/* --- "No. of Vendors" Styles --- */
+
+.lp-nvendors-section {
+  width: 100%;
+  padding: 4rem 2rem;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+  background-color: #fff;
+  text-align: center;
+}
+
+.lp-nvendors-title {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #54332a; /* Theme color */
+  margin-bottom: 3rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.lp-nvendors-container {
+  display: flex;
+  justify-content: center; /* Center items */
+  align-items: flex-start;
+  flex-wrap: wrap;
+  gap: 1rem; /* Space between items, especially on wrap */
+}
+
+.lp-nvendors-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background-color: #F3F3F3; /* Light gray box */
+  padding: 1rem 1rem 1.5rem 1rem;
+  border-radius: 12px;
+  min-width: 150px;
+  /* box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05); */
+}
+
+/* Frame for vendor icons */
+.lp-nvendors-icon-frame {
+  width: 80px;
+  height: 80px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 1rem;
+}
+
+/* Image style for vendor icons */
+.lp-nvendors-icon-img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.lp-nvendors-count {
+  font-size: 2.2rem;
+  font-weight: 700;
+  color: #333;
+  margin: 0;
+  position: relative; /* For the underline */
+  padding-bottom: 0.75rem;
+}
+
+/* Orange underline */
+.lp-nvendors-count::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 100%;
+  height: 3px;
+  background-color: #ff7f41; /* Theme orange */
+  border-radius: 2px;
+}
+
+.lp-nvendors-name {
+  font-size: 1rem;
+  font-weight: 600;
+  color: #555;
+  margin-top: 0.75rem;
+}
+
+/* --- Mobile Responsive for Vendors --- */
+
+@media (max-width: 768px) {
+  .lp-nvendors-title {
+    font-size: 1.6rem;
+  }
+  .lp-nvendors-container {
+    gap: 1.5rem;
+  }
+  .lp-nvendors-item {
+    min-width: 120px;
+    padding: 1.5rem 1rem;
+  }
+  .lp-nvendors-icon-frame {
+    width: 60px;
+    height: 60px;
+  }
+  .lp-nvendors-count {
+    font-size: 1.8rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .lp-nvendors-section {
+    padding: 1.5rem 1rem;
+  }
+  .lp-nvendors-title {
+    font-size: 1.4rem;
+  }
+  .lp-nvendors-container {
+    gap: 1rem;
+    justify-content: center; /* Center items on small screens */
+  }
+  .lp-nvendors-item {
+    /* Let items stack more naturally */
+    min-width: 100px;
+    padding: 1rem 0.5rem;
+    flex-basis: 40%; /* Each item takes ~40% width */
+  }
+  .lp-nvendors-icon-frame {
+    width: 50px;
+    height: 50px;
+  }
+  .lp-nvendors-count {
+    font-size: 1.6rem;
+  }
+  .lp-nvendors-name {
+    font-size: 0.9rem;
+  }
+}
+
+
+/* --- "Why Meelova?" Styles --- */
+
+.lp-why-section {
+  width: 100%;
+  padding: 4rem 2rem;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+  background-color: #FDFBF8; /* Very light cream background */
+  display: flex;
+  justify-content: center;
+  align-items: start;
+  gap: 4rem;
+  flex-wrap: wrap; /* Allow wrapping on mobile */
+}
+
+/* Left side: Testimonials */
+.lp-why-testimonials {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  flex: 1;
+  max-width: 300px;
+}
+
+.lp-why-testimonial-box {
+  position: relative;
+  padding: 2rem;
+  border: 2px dashed #ff7f41; /* Orange dashed border */
+  border-radius: 12px;
+  background: #fff;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+.lp-why-quote-icon {
+  position: absolute;
+  top: -1.2rem;
+  left: 1.5rem;
+  font-size: 3rem;
+  font-weight: 700;
+  color: #ff7f41;
+  background: #FDFBF8; /* Match section bg */
+  padding: 0 0.5rem;
+  line-height: 1;
+}
+
+.lp-why-testimonial-text {
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #333;
+  margin: 0;
+  line-height: 1.5;
+}
+
+/* Right side: Features */
+.lp-why-features {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start; /* Align title and button left */
+  flex: 1;
+  max-width: 450px;
+}
+
+.lp-why-title {
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: #54332a;
+  margin-top: 0;
+  margin-bottom: 2rem;
+  text-align: center;
+}
+
+.lp-why-features-list {
+  list-style: none;
+  text-align: start;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.lp-why-feature-item {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.lp-why-feature-icon {
+  color: #ff7f41;
+  font-size: 1.8rem;
+  flex-shrink: 0;
+}
+
+.lp-why-feature-item p {
+  margin: 0;
+  font-size: 1.1rem;
+  color: #333;
+  line-height: 1.5;
+  font-weight: 500;
+}
+
+.lp-why-cta-button {
+  background-color: #3B5998; /* Dark blue from screenshot */
+  color: #fff;
+  font-size: 1rem;
+  font-weight: 600;
+  border: none;
+  border-radius: 50px;
+  padding: 0.9rem 2.5rem;
+  cursor: pointer;
+  margin-top: 2.5rem;
+  transition: all 0.3s ease;
+}
+
+.lp-why-cta-button:hover {
+  background-color: #324a7e;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+/* --- Mobile Responsive for "Why Meelova?" --- */
+
+@media (max-width: 768px) {
+  .lp-why-section {
+    flex-direction: column; /* Stack columns */
+    gap: 3rem;
+    padding: 3rem 1.5rem;
+  }
+  .lp-why-features {
+    align-items: center; /* Center content on mobile */
+    text-align: center;
+  }
+  .lp-why-title {
+    font-size: 2rem;
+  }
+  .lp-why-feature-item {
+    text-align: left; /* Keep feature text left-aligned */
+  }
+}
+

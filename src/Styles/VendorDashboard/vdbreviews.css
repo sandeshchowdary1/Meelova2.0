@@ -1,0 +1,59 @@
+.review-score-box {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.review-score-main {
+    font-size: 48px;
+    font-weight: 800;
+    margin-bottom: 8px;
+}
+
+.stars {
+    color: #FFD700;
+    margin-bottom: 8px;
+    display: flex;
+    justify-content: center;
+    gap: 4px;
+}
+
+.reviews-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+}
+
+.review-card {
+    background: white;
+    padding: 24px;
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-sm);
+}
+
+.review-author {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 12px;
+}
+
+.author-img {
+    width: 40px;
+    height: 40px;
+    border-radius: 8px;
+    background: #ddd;
+}
+
+.reply-btn {
+    background: var(--primary-orange);
+    color: white;
+    border: none;
+    padding: 8px 16px;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 13px;
+    cursor: pointer;
+    margin-top: 16px;
+}

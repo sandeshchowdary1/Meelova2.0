@@ -1,0 +1,149 @@
+.requestsuccess-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  text-align: center;
+  padding: 40px 20px;
+  box-sizing: border-box;
+}
+.requestsuccess-booking-link {
+  text-decoration: none;
+  color: inherit;
+}
+.requestsuccess-image {
+  width: 200px;
+  height: 200px;
+  margin-bottom: 30px;
+}
+
+.requestsuccess-heading {
+  font-size: 38px;
+  font-weight: bold;
+  margin-bottom: 20px;
+  color: #222;
+}
+
+.requestsuccess-text {
+  font-size: 22px;
+  color: #444;
+  margin-bottom: 50px;
+  line-height: 1.5;
+}
+
+.requestsuccess-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+.requestsuccess-booking-btn {
+  border: 2px solid #007bff;
+  background-color: transparent;
+  color: #007bff;
+  width: 200px;
+  height: 52px;
+  border-radius: 12px;
+  padding: 6px 12px;
+  font-size: 18px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.requestsuccess-booking-btn:hover {
+  background-color: #007bff;
+  color: white;
+}
+
+.requestsuccess-download-btn {
+  background-color: #0b87da;
+  color: white;
+  width: 200px;
+  height: 52px;
+  font-weight: bold;
+  padding: 6px 12px;
+  border: none;
+  border-radius: 10px;
+  font-size: 18px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.requestsuccess-download-btn:hover {
+  background-color: #066eb3;
+}
+
+/* -------- Responsive Styles -------- */
+
+/* Tablets (≤1024px) */
+@media (max-width: 1024px) {
+  .requestsuccess-image {
+    width: 180px;
+    height: 180px;
+  }
+  .requestsuccess-heading {
+    font-size: 32px;
+  }
+  .requestsuccess-text {
+    font-size: 20px;
+  }
+}
+
+/* Tablets (≤768px) */
+@media (max-width: 768px) {
+  .requestsuccess-image {
+    width: 160px;
+    height: 160px;
+  }
+  .requestsuccess-heading {
+    font-size: 28px;
+  }
+  .requestsuccess-text {
+    font-size: 18px;
+  }
+  .requestsuccess-buttons {
+    gap: 20px;
+  }
+}
+
+/* Mobile (≤480px) */
+@media (max-width: 480px) {
+  .requestsuccess-image {
+    width: 120px;
+    height: 120px;
+  }
+  .requestsuccess-heading {
+    font-size: 24px;
+  }
+  .requestsuccess-text {
+    font-size: 16px;
+  }
+  .requestsuccess-buttons {
+    flex-direction: column;
+    gap: 16px;
+  }
+  .requestsuccess-booking-btn,
+  .requestsuccess-download-btn {
+    width: 180px;
+    height: 46px;
+    font-size: 16px;
+  }
+}
+
+/* Small Mobile (≤360px) */
+@media (max-width: 360px) {
+  .requestsuccess-heading {
+    font-size: 20px;
+  }
+  .requestsuccess-text {
+    font-size: 15px;
+  }
+  .requestsuccess-booking-btn,
+  .requestsuccess-download-btn {
+    width: 160px;
+    font-size: 15px;
+  }
+}

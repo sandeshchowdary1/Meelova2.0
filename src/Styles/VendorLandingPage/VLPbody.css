@@ -1,0 +1,564 @@
+/* --- BASE STYLES --- */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap');
+
+.VLP-body-page {
+    min-height: 100vh;
+    background-color: #F8F8F8;
+    color: #000000;
+    font-family: 'Poppins', sans-serif;
+    box-sizing: border-box;
+    overflow-x: hidden;
+    line-height: 1.6;
+}
+
+.VLP-body-section {
+    margin-top: 50px;
+    padding: 2rem 1rem;
+    max-width: 1200px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+
+.VLP-body-heading {
+    font-size: 2.5rem;
+    font-weight: 700;
+    margin-bottom: 10px;
+    color: #1F2937;
+}
+
+.VLP-body-subheading {
+    font-size: 1rem;
+    color: #4B5563;
+    margin-top: 0px;
+    margin-bottom: 30px;
+}
+
+.VLP-body-card {
+    background-color: #FFFFFF;
+    border-radius: 0.75rem;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -2px rgba(0, 0, 0, 0.1);
+    transition: transform 0.2s, box-shadow 0.2s;
+    /* height: 100%; */
+}
+
+.VLP-body-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -4px rgba(0, 0, 0, 0.1);
+}
+
+/* --- ICON SIZING --- */
+.VLP-body-icon-size-large { width: 36px; height: 36px; }
+.VLP-body-icon-size-medium { width: 32px; height: 32px; }
+.VLP-body-icon-size-small { width: 14px; height: 14px; }
+.VLP-body-icon-size-xl { width: 64px; height: 64px; }
+
+/* ---------------------------------------------------- */
+/* 1. WHY PARTNER WITH MEELOVA */
+/* ---------------------------------------------------- */
+.VLP-body-benefits-grid {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 1.5rem;
+}
+
+.VLP-body-benefit-item {
+    padding: 1.5rem;
+    text-align: center;
+}
+
+.VLP-body-icon-wrapper {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 1rem;
+}
+
+.VLP-body-benefit-item .VLP-body-card-title {
+    font-size: 1.125rem;
+    font-weight: 600;
+    margin-bottom: 0.5rem;
+}
+
+.VLP-body-benefit-item .VLP-body-card-description {
+    font-size: 0.875rem;
+    color: #4B5563;
+}
+
+/* ---------------------------------------------------- */
+/* 2. HOW TO ENROLL YOUR SERVICE */
+/* ---------------------------------------------------- */
+/* ---------------------------------------------------- */
+/* 2. HOW TO ENROLL YOUR SERVICE  — FINAL DESIGN */
+/* ---------------------------------------------------- */
+
+.VLP-body-enrollment-steps {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 2.2rem;
+    
+}
+
+.VLP-body-step {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 180px;
+    text-align: center;
+}
+
+.VLP-body-step-icon-container {
+    width: 72px;
+    height: 72px;
+    border-radius: 50%;
+    background: white;
+    border: 2px solid pink; 
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 0.9rem;
+}
+
+.VLP-body-step-title {
+    margin-top: 0.1rem;
+    font-size: 15px;
+    font-weight: 600;
+    margin-bottom: 0.1rem;
+    color: #111827;
+}
+
+.VLP-body-step-description {
+    font-size: 0.82rem;
+    color: #6B7280;
+    
+}
+
+.VLP-body-arrow {
+    width: 20px;
+    height: 20px;
+    margin-top: 2.3rem;
+    opacity: 1;
+}
+
+
+/* ---------------------------------------------------- */
+/* 3. SECURE & TRANSPARENT PAYMENTS */
+/* ---------------------------------------------------- */
+.VLP-body-payment-features-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 2rem;
+}
+
+.VLP-body-payment-card {
+    display: flex;
+    align-items: center;   /* 👈 centers icon + text block */
+    text-align: left;
+    padding: 1.5rem;
+}
+
+.VLP-body-feature-icon {
+    flex-shrink: 0;
+    margin-right: 1rem;
+}
+
+
+.VLP-body-feature-title {
+    font-size: 1.125rem;
+    font-weight: 600;
+    margin-bottom: 0.25rem;
+}
+
+.VLP-body-feature-icon,.VLP-body-feature-title{
+    display: flex;
+}
+
+.VLP-body-feature-description {
+    font-size: 0.875rem;
+    color: #6B7280;
+}
+
+.VLP-body-supported-heading {
+    font-size: 1.5rem;
+    font-weight: 700;
+    margin-top: 4rem;
+    margin-bottom: 2rem;
+}
+
+.VLP-body-supported-logos {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 1rem 4rem;
+}
+
+.VLP-body-placeholder-logo {
+    height: 2.5rem;
+    width: 8rem;
+    background-color: #F3F4F6;
+    border-radius: 0.25rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.75rem;
+    font-weight: 700;
+    color: #6B7280;
+    border: 1px solid #D1D5DB;
+}
+
+.VLP-body-payment-logo {
+    height: 3rem; /* Adjust height as needed */
+    width: auto;
+    object-fit: contain;
+}
+
+.VLP-body-supported-icons {
+    display: flex;
+    justify-content: center;
+    gap: 3rem;
+    margin-top: 1.5rem;
+}
+
+.VLP-body-payment-item {
+    text-align: center;
+}
+
+.VLP-body-payment-circle {
+    width: 64px;
+    height: 64px;
+    border-radius: 50%;
+    background: #FFF3EC;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 0.5rem;
+}
+
+.VLP-body-payment-icon {
+    width: 30px;
+    height: 30px;
+    color: #FF7F41;
+}
+
+.VLP-body-payment-item p {
+    font-size: 0.95rem;
+    font-weight: 500;
+    color: #111827;
+}
+
+/* ---------------------------------------------------- */
+/* TESTIMONIALS — POLISHED PRODUCTION DESIGN */
+/* ---------------------------------------------------- */
+
+.VLP-body-testimonials-container {
+    position: relative;
+    overflow: hidden;
+    padding: 2rem 0;
+}
+
+.VLP-body-testimonials-grid {
+    position: relative;
+    height: 320px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Base card */
+.VLP-body-testimonial-card {
+    position: absolute;
+    width: 360px;
+    padding: 1.75rem;
+    border-radius: 14px;
+    background: #ffffff;
+    opacity: 0;
+    transform: scale(0.9);
+    transition: all 0.6s ease;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+}
+
+/* Active (center) */
+.testimonial-active {
+    opacity: 1;
+    transform: translateX(0) scale(1.05);
+    z-index: 3;
+    box-shadow: 0 18px 45px rgba(0, 0, 0, 0.15);
+}
+
+/* Left */
+.testimonial-left {
+    opacity: 0.5;
+    transform: translateX(-420px) scale(0.95);
+    z-index: 2;
+}
+
+/* Right */
+.testimonial-right {
+    opacity: 0.5;
+    transform: translateX(420px) scale(0.95);
+    z-index: 2;
+}
+
+/* Hidden */
+.testimonial-hidden {
+    opacity: 0;
+    transform: scale(0.85);
+    z-index: 1;
+}
+
+/* Vendor info */
+.VLP-body-vendor-info {
+    display: flex;
+    align-items: center;
+    margin-bottom: 1rem;
+}
+
+.VLP-body-vendor-info img {
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    margin-right: 0.75rem;
+}
+
+.VLP-body-vendor-name {
+    font-weight: 600;
+    font-size: 0.95rem;
+    color: #111827;
+}
+
+.VLP-body-vendor-role {
+    font-size: 0.8rem;
+    color: #6B7280;
+}
+
+/* Text */
+.VLP-body-testimonial-text {
+    font-size: 0.9rem;
+    line-height: 1.6;
+    color: #374151;
+    margin-bottom: 1rem;
+}
+
+/* Stars */
+.VLP-body-rating {
+    display: flex;
+}
+
+/* Mobile */
+@media (max-width: 640px) {
+    .VLP-body-testimonials-grid {
+        height: auto;
+        flex-direction: column;
+    }
+
+    .VLP-body-testimonial-card {
+        position: relative;
+        width: 100%;
+        opacity: 1;
+        transform: none;
+        margin-bottom: 1rem;
+    }
+}
+
+/* ---------------------------------------------------- */
+/* 5. TRUSTED PARTNERS WITH MEELOVA */
+/* ---------------------------------------------------- */
+.VLP-body-partner-logos {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 2rem 4rem;
+}
+
+.VLP-body-partner {
+    font-size: 1.25rem;
+    font-weight: 700;
+    color: #374151;
+    transition: color 0.2s;
+}
+
+.VLP-body-partner:hover {
+    color: #FF7F41;
+}
+
+/* ---------------------------------------------------- */
+/* 6. FREQUENTLY ASKED QUESTIONS (FAQ) */
+/* ---------------------------------------------------- */
+.VLP-body-faq-container {
+    max-width: 64rem;
+    margin: 0 auto;
+    text-align: left;
+    padding: 1rem 2rem;
+}
+
+.VLP-body-faq-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    column-gap: 2.5rem;
+}
+
+.VLP-body-faq-item {
+    border-bottom: 1px solid #E5E7EB;
+    padding: 1rem 0;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.VLP-body-faq-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.VLP-body-faq-question {
+    font-weight: 600;
+    font-size: 1.125rem;
+    color: #000000;
+    padding-right: 0.5rem;
+}
+
+.VLP-body-faq-icon {
+    flex-shrink: 0;
+    transition: transform 0.3s;
+}
+
+.VLP-body-faq-item.open .VLP-body-faq-icon {
+    transform: rotate(180deg);
+}
+
+.VLP-body-faq-answer {
+    margin-top: 0.75rem;
+    color: #4B5563;
+    transition: max-height 0.3s ease-in-out;
+}
+
+/* ---------------------------------------------------- */
+/* 7. MARKET SIZE */
+/* ---------------------------------------------------- */
+.VLP-body-stats-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2rem;
+}
+
+.VLP-body-stat {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.VLP-body-stat-value {
+    font-size: 1.875rem;
+    font-weight: 700;
+    margin-bottom: 0.5rem;
+    color: #FF7F41; /* Primary orange */
+}
+
+.VLP-body-stat-description {
+    font-size: 1.125rem;
+    font-weight: 500;
+    text-align: center;
+}
+
+
+/* --- RESPONSIVENESS (MEDIA QUERIES) --- */
+
+/* Tablet/Small Desktop (max-width 1024px) */
+@media (max-width: 1024px) {
+    .VLP-body-section {
+        padding: 3rem 1.5rem;
+    }
+    
+    /* Benefits: 2 columns */
+    .VLP-body-benefits-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    
+    /* Enrollment: Vertical stack with gaps */
+    .VLP-body-enrollment-steps {
+    flex-direction: column;
+    align-items: center;
+    gap: 1.2rem;
+}
+
+.VLP-body-arrow {
+    transform: rotate(90deg);
+    margin: 0.6rem 0;
+}
+
+
+    /* Payments: 1 column */
+    .VLP-body-payment-features-grid {
+        grid-template-columns: 1fr;
+    }
+
+    /* Testimonials: 2 columns, hide nav icons */
+    .VLP-body-testimonials-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 1.5rem;
+    }
+    
+    .VLP-body-nav-icon {
+        display: none; 
+    }
+
+    /* FAQ: 1 column */
+    .VLP-body-faq-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* Mobile (max-width 640px) */
+@media (max-width: 640px) {
+    .VLP-body-section {
+        padding: 2rem 1rem;
+    }
+    
+    .VLP-body-heading {
+        font-size: 2rem;
+    }
+    .VLP-body-subheading {
+        margin-bottom: 1.5rem;
+    }
+
+    /* Benefits: 1 column */
+    .VLP-body-benefits-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 1rem;
+    }
+
+    /* Testimonials: 1 column, auto-height text */
+    .VLP-body-testimonials-grid {
+        grid-template-columns: 1fr;
+        gap: 1rem;
+    }
+    .VLP-body-testimonial-text {
+        height: auto;
+    }
+
+    /* Partners: Tighter spacing */
+    .VLP-body-partner-logos {
+        gap: 1rem 2rem;
+    }
+
+    /* Market Size: 1 column */
+    .VLP-body-stats-grid {
+        grid-template-columns: 1fr;
+        gap: 2rem;
+    }
+    
+    .VLP-body-step-description {
+        padding: 0 1rem;
+    }
+    .VLP-body-step-title {
+        margin-top: 0.25rem;
+    }
+    .VLP-body-arrow {
+        margin: -1rem auto 0.5rem auto;
+    }
+    .VLP-body-faq-container {
+        padding: 1rem;
+    }
+}

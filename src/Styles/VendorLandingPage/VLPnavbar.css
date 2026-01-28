@@ -1,0 +1,129 @@
+/* --- Import Google Font --- */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap');
+
+.vlp-navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: white;
+  padding: 10px 20px;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.1);
+  position: relative;
+  z-index: 10;
+  font-family: 'Poppins', sans-serif;
+  
+  
+}
+
+/* --- Left Section --- */
+.vlp-navbar-left {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  
+}
+
+.vlp-navbar-logo-link {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  text-decoration: none;
+}
+
+.logo-text {
+  font-size: 28px;
+  font-weight: bold;
+  color: rgb(255, 150, 1);
+  letter-spacing: 0.5px;
+  font-weight: bold;
+}
+
+.vlp-navbar-logo {
+  display: flex;
+  height: 70px;
+  width: 70px;
+  
+}
+
+.vlp-navbar-brand {
+  font-size: 1rem;
+  font-weight: 700;
+  color: #FF7F41;
+  letter-spacing: 0.5px;
+  
+}
+
+/* --- Right Section --- */
+.vlp-navbar-right {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+
+.vlp-navbar-icon {
+  height: 40px;
+  width: 45px;
+  font-size: 18px;
+  cursor: pointer;
+  color: #000;
+  transition: 0.3s;
+}
+
+.vlp-navbar-icon:hover {
+  color: #FF7F41;
+}
+
+.vlp-navbar-text {
+  font-size: 0.95rem;
+  color: #000;
+  font-weight: 500;
+}
+
+.vlp-navbar-btn {
+  background-color: #FF7F41;
+  color: #fff;
+  border: none;
+  padding: 8px 18px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: 0.3s ease;
+  font-family: 'Poppins', sans-serif;
+}
+
+.vlp-navbar-btn:hover {
+  background-color: #ff955f;
+}
+
+/* --- Mobile Menu --- */
+.vlp-navbar-toggle {
+  display: none;
+  font-size: 22px;
+  cursor: pointer;
+}
+
+/* --- Responsive --- */
+@media (max-width: 768px) {
+  .vlp-navbar {
+    padding: 12px 32px;
+}
+  .vlp-navbar-right {
+    position: absolute;
+    top: 60px;
+    right: 0;
+    background-color: #Fff;
+    flex-direction: column;
+    width: 100%;
+    gap: 16px;
+    padding: 16px 0;
+    display: none;
+  }
+
+  .vlp-navbar-right.active {
+    display: flex;
+  }
+
+  .vlp-navbar-toggle {
+    display: block;
+  }
+}
